@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emotion Dash</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+  <script defer src="main.js?v=20240924"></script>
+</head>
+<body>
+  <main class="layout">
+    <section class="viewport">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div class="hud">
+        <div class="hud-top">
+          <div id="emotion-status">Detecting face…</div>
+          <button id="pause-btn" type="button">Pause</button>
+        </div>
+      </div>
+    </section>
+    <section class="camera-panel">
+      <video id="webcam" autoplay muted playsinline></video>
+      <div class="instructions-card">
+        <h2>How to play</h2>
+        <p>• Allow camera access.</p>
+        <p>• Smile to vault ground blocks and glowing orbs.</p>
+        <p>• Show anger to unleash a smash blast (watch the ring).</p>
+        <p>• Collisions cost a heart — pause anytime with the button or P.</p>
+      </div>
+      <p class="note">Your video feed stays on this device. Expressions run locally in your browser.</p>
+    </section>
+  </main>
+</body>
+</html>
